@@ -56,10 +56,6 @@ defaultContentLanguage = "en"
       imageHeight = 160
       imageTitle = "Cody Lewis"
 
-      [[languages.en.params.profileMode.buttons]]
-        name = "Syntax Tree Generator"
-        url = "https://syntaxtree.codylewis.net/"
-
 [languages.ga]
   languageName = "Gaeilge"
   locale = "ga"
@@ -79,7 +75,3 @@ defaultContentLanguage = "en"
       imageWidth = 160
       imageHeight = 160
       imageTitle = "Cody Lewis"
-
-      [[languages.ga.params.profileMode.buttons]]
-        name = "Gineadóir Crann Comhréire"
-        url = "https://syntaxtree.codylewis.net/"
